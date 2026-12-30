@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# Backend runtime
+backend/data/
+backend/.env
+*.p8
+
+# Xcode
+ios/**/xcuserdata/
+ios/**/DerivedData/
+ios/build/
+*.xcuserstate
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Office temp files
+~$*
+
+# Local review scratch
+._codex_prd_review_*/
